@@ -1,0 +1,21 @@
+.profile-card {
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 30px rgba(0, 200, 255, 0.3);
+  transition: box-shadow 0.3s ease;
+  position: relative;
+  height: 200px;
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+.profile-card:hover {
+  box-shadow: 0 0 50px rgba(0, 200, 255, 0.6);
+}
+
+#section-bg{
+  background-image: url(../../assets/backtwo.jpg);
+  background-position: center;
+  background-size: cover;
+}
